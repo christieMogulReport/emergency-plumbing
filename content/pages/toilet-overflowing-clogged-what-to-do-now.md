@@ -64,7 +64,7 @@ Overflow water from a clogged bowl can carry the same germs as sewage, so treat 
 - **Wash hard surfaces with soap and warm water, then disinfect** with no more than 1 cup of bleach per gallon of water. **Never mix bleach with ammonia.**
 - **Open a window and run a fan**, and wash your hands well afterward.
 
-If water went through the floor and is dripping into a ceiling below, or soaked under vinyl or into subfloor, get it dried out quickly. As our [water heater guide](/water-heater-leaking-what-to-do-tonight/) notes, mold can start within 24 to 48 hours in wet building materials. Take photos before cleanup if you might file an insurance claim.
+If water went through the floor and is dripping into a ceiling below (see [Water Leaking Through the Ceiling?](/water-leaking-through-ceiling-what-to-do/)), or soaked under vinyl or into subfloor, get it dried out quickly. As our [water heater guide](/water-heater-leaking-what-to-do-tonight/) notes, mold can start within 24 to 48 hours in wet building materials. Take photos before cleanup if you might file an insurance claim.
 
 ## Call a plumber tonight, or wait?
 
