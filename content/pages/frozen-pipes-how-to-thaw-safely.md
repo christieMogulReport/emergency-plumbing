@@ -76,7 +76,7 @@ From the Red Cross unless noted:
 - Open kitchen and bathroom cabinet doors so warm air reaches the pipes (move cleaners out of children's reach).
 - Keep garage doors closed if water lines run through the garage.
 - Keep the thermostat at the same temperature day and night during a cold snap. If you're away, leave the heat on, no lower than 55°F.
-- Before winter: disconnect and drain outdoor hoses, close the inside valve to the hose bib and leave the outside tap open to drain, and insulate pipes in attics, basements, crawl spaces, and under sinks (pipe sleeves or UL-listed heat tape).
+- Before winter: disconnect and drain outdoor hoses, close the inside valve to the hose bib and leave the outside tap open to drain, and insulate pipes in attics, basements, crawl spaces, and under sinks (pipe sleeves or UL-listed heat tape). If an outdoor faucet already froze and now leaks into the wall when you turn it on, see [Outdoor Faucet (Hose Bib) Burst or Leaking Into the Wall After a Freeze?](/outdoor-faucet-hose-bib-burst-leaking-after-freeze/)
 - Angi adds sealing cracks that let cold air reach pipes.
 
 ## Sources
