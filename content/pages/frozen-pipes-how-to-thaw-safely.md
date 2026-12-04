@@ -21,7 +21,7 @@ The [Red Cross](https://www.redcross.org/get-help/how-to-prepare-for-emergencies
 
 **Where to look.** Pipes that freeze most often (Red Cross): outdoor hose bibs, pool and sprinkler lines, supply pipes in unheated basements, crawl spaces, attics, garages, and kitchen cabinets, and pipes running along poorly insulated exterior walls. Also check where the water service enters the house through the foundation. Angi suggests following the line back from each affected faucet and feeling for the coldest spot.
 
-**Only one faucet, or the whole house?** If one sink is dry and the rest work, the freeze is probably on that fixture's line (often an exterior wall or cabinet). If nothing in the house has water, the freeze may be near where the line enters, or the problem may be the utility's side. Check with neighbors or your water utility before assuming it's inside your walls. *(This is general troubleshooting logic, not from a cited source.)*
+**Only one faucet, or the whole house?** If one sink is dry and the rest work, the freeze is probably on that fixture's line (often an exterior wall or cabinet). If nothing in the house has water, the freeze may be near where the line enters, or the problem may be the utility's side. Check with neighbors or your water utility before assuming it's inside your walls. *(This is general troubleshooting logic, not from a cited source.)* For a step-by-step check of the whole-house case, including well pumps and frozen service lines, see [No Water in the House at All? What to Check Tonight](/no-water-in-house-at-all-what-to-check/).
 
 ## Step by step: thawing a pipe you can reach
 
