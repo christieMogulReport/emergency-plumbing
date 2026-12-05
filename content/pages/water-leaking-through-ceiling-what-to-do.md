@@ -56,7 +56,7 @@ You need to know which, because you'd call a plumber for one and a roofer for th
 
 - **Go upstairs or call your neighbor.** The water is often coming from their toilet, tub, washer, or water heater. Ask them to stop using it and close the fixture valve.
 - **Tell the landlord or building management right away, in writing** (a text or email, with photos and the time). Allstate's condo guidance lists turning the water off at its source, calling for professional help, and contacting your insurer. Getting it in writing gives you a record if the repair drags on, like the month-long leak one poster on X described. *(The "in writing" advice is our general guidance.)*
-- **Renters:** your landlord's policy usually covers the building, not your belongings. Check whether you have renters insurance. Texas's insurance department says most homeowner **and renters** policies cover sudden and accidental water damage, such as a burst pipe, toilet overflow, or broken washer hose.
+- **Renters:** your landlord's policy usually covers the building, not your belongings. Check whether you have renters insurance. Texas's insurance department says most homeowner **and renters** policies cover sudden and accidental water damage, such as a burst pipe, toilet overflow, or broken washer hose. If the landlord isn't responding, see [Renting and Have a Plumbing Emergency? What to Do When the Landlord Won't Fix It](/renter-plumbing-emergency-landlord-not-responding/).
 
 ## Do you have to cut the ceiling open?
 

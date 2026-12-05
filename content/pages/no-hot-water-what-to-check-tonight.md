@@ -16,7 +16,7 @@ draft: false
 - **Did the power just go out or flicker?** Lennox says outages and power surges can trip an electric heater's reset button.
 - **Any water on the floor around the tank?** If so, stop here and follow the [water heater leak guide](/water-heater-leaking-what-to-do-tonight/).
 - **Gas or electric?** A gas heater has a gas pipe and a vent pipe on top. An electric heater has a cable going into it and no flue *(general identification tip, not from a cited source)*.
-- **Apartment or shared building?** If the whole building is out, the problem is the building's system. Tell your landlord or building manager rather than calling a plumber yourself.
+- **Apartment or shared building?** If the whole building is out, the problem is the building's system. Tell your landlord or building manager rather than calling a plumber yourself. If they won't fix it, see [what renters can do when the landlord won't fix a plumbing emergency](/renter-plumbing-emergency-landlord-not-responding/).
 
 ## Electric tank heater: what to check
 
