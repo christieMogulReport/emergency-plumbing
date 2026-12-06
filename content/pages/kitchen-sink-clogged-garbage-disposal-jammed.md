@@ -49,7 +49,7 @@ These steps come from InSinkErator's support pages. Other brands are similar, bu
 
 - Water is overflowing and you can't stop it
 - Several drains are backing up at once, or sewage is coming up anywhere (see the [sewer backup guide](/sewer-backup-what-to-do-right-now/))
-- Water is leaking under the sink into the cabinet or floor and you can't stop it. If it won't stop, shut off the water (see the [burst pipe guide](/burst-pipe-what-to-do-first-10-minutes/) for finding your main shutoff)
+- Water is leaking under the sink into the cabinet or floor and you can't stop it. If it won't stop, shut off the water (see the [burst pipe guide](/burst-pipe-what-to-do-first-10-minutes/) for finding your main shutoff, and [Leak Under the Sink or a Supply Line Burst?](/leak-under-sink-supply-line-burst-what-to-do/) for the valves under the sink)
 
 **It can usually wait until a regular-hours visit if** it's only the kitchen sink, it isn't overflowing, and you can wash dishes elsewhere for now. Night, weekend, and holiday calls usually cost more. *(Our general guidance; ask any plumber for their after-hours rate before they come out.)*
 

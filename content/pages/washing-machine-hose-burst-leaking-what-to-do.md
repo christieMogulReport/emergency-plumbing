@@ -98,6 +98,7 @@ For scale: the older IBHS claims study reported by Insurance Journal (2013) put 
 - **Turning the valves off between loads?** Opinions differ. In one [r/Plumbing thread](https://www.reddit.com/r/Plumbing/comments/8mkvvb/should_washing_machine_faucets_be_shut_off/), some replies said it's unnecessary day to day and suggested shutting the main when you're away, while others recommended braided hoses or hoses with a built-in check valve that closes if the hose bursts (anecdotal). At minimum, close the washer valves (or the main) before you travel for the holiday.
 - **A hose that looks swollen is an emergency in waiting.** In another [r/Plumbing thread](https://www.reddit.com/r/Plumbing/comments/wdm5af/washing_machine_hose_looks_bulged_and_like_it_can/), a homeowner posted a bulging washer hose, and replies told them to turn the water off and swap it for braided hoses right away (anecdotal).
 - **Don't run the washer overnight or while nobody's home**, so someone is there to hit the valves.
+- **Check the braided supply lines under your sinks too.** They fail the same way; see [Leak Under the Sink or a Supply Line Burst?](/leak-under-sink-supply-line-burst-what-to-do/)
 
 ## Sources
 
