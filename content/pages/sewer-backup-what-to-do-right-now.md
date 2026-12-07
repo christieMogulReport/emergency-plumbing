@@ -99,6 +99,7 @@ Often **not by default.** The [Michigan Department of Insurance and Financial Se
 - **If backups keep happening,** have the lateral camera-inspected for roots or a break (Madison).
 - **Save your city's 24/7 sewer number in your phone now.** Roseville makes the same suggestion.
 - **Basement water that's groundwater, not sewage?** If the sump pit is overflowing or the pump won't run, see [Sump Pump Stopped Working or the Power Is Out?](/sump-pump-not-working-basement-flooding/)
+- **Only the tub or shower is slow, and nothing comes up when you flush?** That's usually a hair clog, not the sewer. See [Shower or Bathtub Drain Clogged and Water Won't Go Down?](/shower-bathtub-drain-clogged-water-standing/)
 - **Sewer smell but no backup?** If the house smells like sewage or rotten eggs and nothing is overflowing, see [House Smells Like Sewer Gas? What to Do Tonight](/sewer-gas-smell-in-house-what-to-do/), which starts with ruling out a natural gas leak.
 - Know where your main water shutoff is too. See the [burst pipe guide](/burst-pipe-what-to-do-first-10-minutes/) and, in cold weather, [frozen pipes](/frozen-pipes-how-to-thaw-safely/).
 

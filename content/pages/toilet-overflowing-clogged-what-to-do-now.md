@@ -102,6 +102,7 @@ These are **published national estimates from Angi, not quotes.** Prices vary by
 - **Keep a flange plunger in each bathroom**, so nobody has to go looking (or flush "one more time") while the bowl is rising.
 - **Test the shutoff valve behind each toilet now.** If it's stiff or doesn't fully stop the water, have it replaced before you need it, and know where your main shutoff is.
 - **Same toilet clogging over and over?** That's worth a plumber's visit; there may be a deeper partial blockage. In freezing weather, also see [frozen pipes](/frozen-pipes-how-to-thaw-safely/).
+- **Shower or tub won't drain, but the toilet is fine?** Usually hair and soap scum near the drain. See [Shower or Bathtub Drain Clogged and Water Won't Go Down?](/shower-bathtub-drain-clogged-water-standing/)
 - **Toilet gurgles or the bathroom smells like sewage?** A dry trap, a failed wax ring, or a roof vent frozen shut can let sewer gas in. See [House Smells Like Sewer Gas?](/sewer-gas-smell-in-house-what-to-do/)
 
 ## Sources
