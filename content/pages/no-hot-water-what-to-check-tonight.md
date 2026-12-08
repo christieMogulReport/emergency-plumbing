@@ -50,6 +50,8 @@ If there's no gas smell:
 
 Tankless units show error codes on their display. Look up the code in the owner's manual or on the manufacturer's website before doing anything else. Angi notes that tankless repairs, especially on condensing units, can cost more than tank repairs because they have more components. *(Error-code advice is general guidance, not from a cited source.)*
 
+**Power went out during a freeze?** Many tankless heaters only protect themselves from freezing while they have power. See [Power Out and Freezing Outside?](/power-outage-freezing-weather-protect-pipes/) for the manufacturer's drain-down steps.
+
 ## Call tonight, or wait until morning?
 
 **Call tonight** (or your gas utility first) if:
