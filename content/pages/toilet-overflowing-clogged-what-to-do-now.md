@@ -2,7 +2,7 @@
 title: "Toilet Overflowing or Clogged? How to Stop the Water and Clear It Tonight"
 slug: toilet-overflowing-clogged-what-to-do-now
 description: "Toilet bowl rising toward the rim or already on the floor? How to stop the water in under a minute (flapper, float, shutoff valve), how to tell a one-toilet clog from a main sewer line problem, how to plunge and auger properly, what not to use, safe cleanup, and published cost estimates for a plumber."
-last_updated: 2026-11-23
+last_updated: 2026-12-08
 draft: false
 ---
 <div class="callout"><strong>Water reaching outlets, cords, or a floor vent?</strong> Don't stand in it to touch anything electrical. Switch off the breaker only if you can reach the panel from a dry spot; otherwise call an electrician or your utility. If water is coming up in the tub, shower, or a floor drain too, this isn't a toilet clog: go to <a href="/sewer-backup-what-to-do-right-now/">Sewage Backing Up? What to Do Right Now</a>. <a href="/about/">Safety and disclaimer</a>.</div>
@@ -103,6 +103,7 @@ These are **published national estimates from Angi, not quotes.** Prices vary by
 - **Test the shutoff valve behind each toilet now.** If it's stiff or doesn't fully stop the water, have it replaced before you need it, and know where your main shutoff is.
 - **Same toilet clogging over and over?** That's worth a plumber's visit; there may be a deeper partial blockage. In freezing weather, also see [frozen pipes](/frozen-pipes-how-to-thaw-safely/).
 - **Shower or tub won't drain, but the toilet is fine?** Usually hair and soap scum near the drain. See [Shower or Bathtub Drain Clogged and Water Won't Go Down?](/shower-bathtub-drain-clogged-water-standing/)
+- **Water spraying from the hose behind the toilet, not from the bowl?** That's the supply line, which stays under pressure even when nobody flushes. See [Toilet Supply Line Leaking or Burst?](/toilet-supply-line-leaking-burst-what-to-do/)
 - **Toilet gurgles or the bathroom smells like sewage?** A dry trap, a failed wax ring, or a roof vent frozen shut can let sewer gas in. See [House Smells Like Sewer Gas?](/sewer-gas-smell-in-house-what-to-do/)
 
 ## Sources
