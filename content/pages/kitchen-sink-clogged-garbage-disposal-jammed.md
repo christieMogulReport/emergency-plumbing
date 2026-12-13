@@ -31,7 +31,7 @@ These steps come from InSinkErator's support pages. Other brands are similar, bu
 6. **Test it.** Turn on the cold water, then the disposal. If it jams again, repeat the wrench step. InSinkErator says you may need to do this several times.
 7. **Still dead?** InSinkErator says to check your electrical panel for a tripped breaker or blown fuse.
 
-**Call a plumber if** the disposal still won't run after a reset and a breaker check, it keeps tripping, or it leaks from the body of the unit. *(Our advice.)* Angi says that if a disposal needs replacing, parts alone run about $60 to $300, plus at least two hours of labor.
+**Call a plumber if** the disposal still won't run after a reset and a breaker check, it keeps tripping, or it leaks from the body of the unit. *(Our advice.)* If it's leaking, see [Garbage Disposal Leaking Under the Sink?](/garbage-disposal-leaking-under-sink-what-to-do/) to find which joint it is. Angi says that if a disposal needs replacing, parts alone run about $60 to $300, plus at least two hours of labor.
 
 ## Kitchen sink clogged (disposal or no disposal)
 
