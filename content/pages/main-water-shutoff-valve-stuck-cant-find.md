@@ -68,6 +68,7 @@ Plumbers commonly recommend replacing an old gate valve with a quarter-turn ball
 
 ## Related guides
 
+- [Toilet or Sink Shutoff Valve Stuck, Spinning, or Leaking? What to Do Right Now](/toilet-sink-shutoff-valve-stuck-spinning-leaking/)
 - [Burst Pipe? What to Do in the First 10 Minutes](/burst-pipe-what-to-do-first-10-minutes/)
 - [Frozen Pipes: How to Thaw Them Safely](/frozen-pipes-how-to-thaw-safely/)
 - [Washing Machine Hose Burst or Leaking?](/washing-machine-hose-burst-leaking-what-to-do/)
