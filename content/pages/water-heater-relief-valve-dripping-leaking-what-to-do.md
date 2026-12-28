@@ -104,6 +104,7 @@ These are national estimates, not quotes. Expansion tanks, PRVs, and rerouting a
 ## Related guides
 
 - [Water Heater Leaking: What to Do Tonight](/water-heater-leaking-what-to-do-tonight/)
+- [Expansion Tank Leaking Above Your Water Heater? What to Do Tonight](/expansion-tank-leaking-above-water-heater-what-to-do/)
 - [No Hot Water? What to Check Tonight](/no-hot-water-what-to-check-tonight/)
 - [Tankless Water Heater Stopped Working?](/tankless-water-heater-not-working-frozen-error-code/)
 - [Water Pressure Suddenly Low in the Whole House?](/water-pressure-suddenly-low-whole-house/)
