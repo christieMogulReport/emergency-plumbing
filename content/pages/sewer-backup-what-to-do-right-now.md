@@ -94,7 +94,7 @@ Often **not by default.** The [Michigan Department of Insurance and Financial Se
 
 ## Preventing the next one
 
-- **Know where your sewer cleanout is** and keep it accessible (Davis notes crews may not be able to help if it's buried under landscaping or concrete).
+- **Know where your sewer cleanout is** and keep it accessible (Davis notes crews may not be able to help if it's buried under landscaping or concrete). If it's overflowing in the yard, see [Sewer Cleanout Overflowing in the Yard](/sewer-cleanout-overflowing-yard-what-to-do/).
 - **Don't pour grease down the kitchen drain** or flush wipes. Angi suggests inexpensive drain strainers on kitchen and tub drains.
 - **If backups keep happening,** have the lateral camera-inspected for roots or a break (Madison).
 - **On a septic system instead of city sewer?** See [Septic Tank Backing Up? Plumber or Septic Company — What to Do Right Now](/septic-tank-backing-up-plumber-or-septic-company/)
