@@ -74,6 +74,8 @@ From the American Red Cross, before (or during) freezing weather:
 
 For frost-free faucets, Woodford says the faucet "will not rupture from freezing when the valve is shut off and the hose is removed." So take off the hose, splitter, or timer, close the handle, and let it drain. If a faucet keeps bursting even with the hose off, have a plumber check that it's pitched downward toward the spout, as Woodford's installation instructions require.
 
+Have an in-ground sprinkler system? Its backflow preventer is another common freeze casualty. See [Sprinkler Backflow Preventer Spraying or Cracked After a Freeze?](/sprinkler-backflow-preventer-burst-after-freeze-what-to-do/).
+
 ## Sources
 
 - [Woodford Manufacturing: How a Standard Frost-Proof Faucet Works (Form works.104)](https://www.woodfordmfg.com/Woodford/HowAFaucet/How%20a%20Standard%20Frost-Proof%20Faucet%20Works.pdf)
